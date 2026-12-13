@@ -1,13 +1,13 @@
 ## Project info
 At the top of every project's CLAUDE.md, keep this block always up to date:
-- Client / Business name: -
-- Folder: -
-- GitHub repo: -
+- Client / Business name: Test Client
+- Folder: ~/Websites/test-client-website
+- GitHub repo: https://github.com/Tyrose99/test-client-website
 - Live Vercel URL: -
 - Custom domain: -
 - Plan: -
-- Status: -
-- Date started: -
+- Status: Building
+- Date started: 2026-12-13
 
 ## How every change works (live editing)
 - Every change I ask for: make it, test on phone (390x844) and desktop (1440x900), commit with a clear message, push to main. Vercel auto-deploys, and the live site (Vercel link AND custom domain if connected) updates in about a minute.
