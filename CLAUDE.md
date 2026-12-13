@@ -3,7 +3,7 @@ At the top of every project's CLAUDE.md, keep this block always up to date:
 - Client / Business name: Test Client
 - Folder: ~/Websites/test-client-website
 - GitHub repo: https://github.com/Tyrose99/test-client-website
-- Live Vercel URL: -
+- Live Vercel URL: https://test-client-website-one.vercel.app
 - Custom domain: -
 - Plan: -
 - Status: Building
